@@ -1,0 +1,12 @@
+<resources>
+    <style name="Theme.AutoLocal" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0C0F14</item>
+        <item name="android:statusBarColor">#0C0F14</item>
+        <item name="android:navigationBarColor">#0C0F14</item>
+    </style>
+
+    <style name="Theme.AutoLocal.Projection" parent="Theme.AutoLocal">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources>
